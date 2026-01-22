@@ -1,0 +1,27 @@
+Django>=5.0,<6.0
+django-robots>=5.0
+
+# Frontend
+django-tailwind
+django-browser-reload
+
+django-compressor
+django-meta
+
+# API
+djangorestframework
+django-cors-headers
+
+# AI / HTTP
+requests
+httpx
+python-dotenv
+
+
+# Utilities
+Pillow
+python-dateutil
+
+# Dev
+django-debug-toolbar
+ipython
